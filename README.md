@@ -1,4 +1,4 @@
-The Renderable Quantitative Systems Language (RQSL) Editor is a code editor for the [RQSL programming language] (https://github.com/Lolcarrots/rqsl).
+The Renderable Quantitative Systems Language (RQSL) Editor is a code editor for the [RQSL programming language](https://github.com/Lolcarrots/rqsl).
 
 ## Requirements
 Java 17 or later (JDK), the jlatexmath jar (org.scilab.forge:jlatexmath on Maven Central), and the RQSL language.
